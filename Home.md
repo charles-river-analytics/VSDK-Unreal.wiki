@@ -5,7 +5,7 @@
 The road to developing XR content is full of obstacles. VSDK was made by XR developers for XR developers, to remove some of those obstacles so you can focus on building immersive, interactive experiences.
 
 ## Features
-VSDK Unreal incorporates the same time-saving features as the original VSDK for Unity 3D (https://github.com/charles-river-analytics/VSDK-Unity):
+VSDK Unreal incorporates the same time-saving features as the original [VSDK for Unity 3D](https://github.com/charles-river-analytics/VSDK-Unity):
 - Multiplatform Support
   - Develop your experience once in Unreal Engine and easily deploy it to common XR devices without significant rework.
   - The device roadmap includes less common I/O technologies, such as hand tracking, eye tracking, and haptics, because we believe future XR platforms will rely on these technologies.
