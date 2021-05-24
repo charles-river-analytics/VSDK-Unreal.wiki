@@ -1,6 +1,6 @@
 # Setting up a new level
 
-After you’ve installed VSDK and [created or migrated your project](Installation.md), you’re ready to set up a new level. This tutorial shows you how to create a simple map and character, and set up navigation and teleportation.
+After you’ve installed VSDK and [created or migrated your project](./Installation.md), you’re ready to set up a new level. This tutorial shows you how to create a simple map and character, and set up navigation and teleportation.
 
 
 1. Create a map.
