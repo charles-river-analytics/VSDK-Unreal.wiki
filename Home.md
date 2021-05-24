@@ -1,8 +1,8 @@
 # VSDK Unreal Edition: Overview
 
-*VSDK is now available for the Unreal Engine.*
-
 The road to developing XR content is full of obstacles. VSDK was made by XR developers for XR developers, to remove some of those obstacles so you can focus on building immersive, interactive experiences.
+
+*VSDK is now available for the Unreal Engine.*
 
 ## Features
 VSDK Unreal incorporates the same time-saving features as the original [VSDK for Unity 3D](https://github.com/charles-river-analytics/VSDK-Unity):
