@@ -53,7 +53,7 @@ After you’ve installed VSDK and [created or migrated your project](Installatio
 
       Click **Build Paths** under the Navigation subheading.
 
-      *(To view the resulting Nav Mesh, hit 'P' to toggle the Navigation view in the Unreal Engine editor)*
+      *(To view the resulting Nav Mesh, hit 'P' to toggle the Navigation view in the Unreal Engine editor.)*
 
 7. Test your new level.
 
