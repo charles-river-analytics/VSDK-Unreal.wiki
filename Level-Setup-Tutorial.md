@@ -11,7 +11,7 @@ After you’ve installed VSDK and [created or migrated your project](Installatio
 
 2. Manually create the VR Character.
 
-      *VR Characters can also be created automatically by configuring the spawn point.*
+      *(VR Characters can also be created automatically by configuring the spawn point.)*
 
       Delete the default spawn point in the level.
 
@@ -19,7 +19,7 @@ After you’ve installed VSDK and [created or migrated your project](Installatio
 
       Drag the **BP_VSDKMainCharacter** blueprint into the scene.
 
-![BP_VSDKMainCharacter screenshot](link)
+![BP_VSDKMainCharacter screenshot](./img/level-tutorial/character-bp.png)
 
 3. Include the VSDK input wrapper.
 
@@ -29,7 +29,7 @@ After you’ve installed VSDK and [created or migrated your project](Installatio
 
       Drag **InputWrapperManager_BP** into the scene.
 
-![InputWrapperManager_BP screenshot](link)
+![InputWrapperManager_BP screenshot](./img/level-tutorial/input-wrapper.png)
 
 4. Add a navigation volume to the scene.
 
@@ -37,7 +37,7 @@ After you’ve installed VSDK and [created or migrated your project](Installatio
 
       Select **Nav Mesh Bounds Volume** and drag it into the scene. 
 
-![Mesh Bounds Volume screenshot](link)
+![Mesh Bounds Volume screenshot](./img/level-tutorial/nav-mesh.png)
 
 5. Set up the bounds of where the user can teleport.
 
@@ -45,7 +45,7 @@ After you’ve installed VSDK and [created or migrated your project](Installatio
 
       In the **Brush Settings** section, scale the X and Y dimensions of the navigation mesh to cover the map.
 
-![Brush settings screenshot](link)
+![Brush settings screenshot](./img/level-tutorial/mesh-brush-settings.png)
 
 6. Build the navigation path data for the level.
 
