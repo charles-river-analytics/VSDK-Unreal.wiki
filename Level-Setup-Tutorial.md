@@ -1,4 +1,5 @@
 # Setting up a new level
+> <sub><sup>These instructions are for VSDK Unreal. For VSDK Unity documentation, see the [VSDK Unity wiki](https://github.com/charles-river-analytics/VSDK-Unity/wiki).</sup></sub>
 
 After you’ve installed VSDK and [created or migrated your project](https://github.com/charles-river-analytics/VSDK-Unreal/wiki/Installation), you’re ready to set up a new level. This tutorial shows you how to create a simple map and character, and set up navigation and teleportation.
 
