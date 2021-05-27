@@ -1,7 +1,7 @@
 # Interactable Object Tutorial
 Interactable Objects make up the core of VSDK's interaction system. After reviewing the introduction to the design and implementation of [Interactable Objects in VSDK Unreal](https://github.com/charles-river-analytics/VSDK-Unreal/wiki/Objects.md), follow this tutorial to create an Interactable Object that a user can pick up and throw.
 
-###### 1. Create the Interactable Object.
+##### 1. Create the Interactable Object.
 - Create a Blueprint that’s a child of **BP_SimpleInteractableObject.**
 - Open the child in the full Blueprint editor.
 - Replace the mesh in the static mesh component with a 3D-model of the object you are creating.
