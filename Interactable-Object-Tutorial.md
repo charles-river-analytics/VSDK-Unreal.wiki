@@ -1,5 +1,5 @@
 # Interactable Object Tutorial
-Interactable Objects make up the core of VSDK's interaction system. After reviewing the introduction to the design and implementation of [Interactable Objects in VSDK Unreal](https://github.com/charles-river-analytics/VSDK-Unreal/wiki/Objects), follow this tutorial to create an Interactable Object that a user can pick up and throw.
+Interactable Objects make up the core of VSDK's interaction system. After reviewing the [Introduction to Interactable Objects](https://github.com/charles-river-analytics/VSDK-Unreal/wiki/Introduction-to-Interactable-Objects), follow this tutorial to create an Interactable Object that a user can pick up and throw.
 
 1. Create the Interactable Object.
 
