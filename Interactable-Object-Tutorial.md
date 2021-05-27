@@ -6,7 +6,7 @@ Interactable Objects make up the core of VSDK's interaction system. After review
 - Open the child in the full Blueprint editor.
 - Replace the mesh in the static mesh component with a 3D-model of the object you are creating.
 
-###### 2. Make the object grabbable.
+2. Make the object grabbable.
 - Click on the **Default Grab Component.**
 - In the details pane, under **VSDK,** change the **Grab Attach** option to **ChildGrabAttach.**
 
