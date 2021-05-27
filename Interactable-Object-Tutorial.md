@@ -29,7 +29,7 @@ Interactable Objects make up the core of VSDK's interaction system. After review
    <BR>Connect the input of the new **Set Simulate Physics** node to the output of the **On Interactable Grab** node.
    <BR>Again, right-click in the event graph and start typing “Set Simulate Physics” to search; when the option appears, click it to create another **Set Simulate Physics** node.
    <BR>In the second **Set Simulate Physics** node, check the box for **Simulate**.
-   <BR>Connect the input of the new **Set Simulate Physics** node to the output of the **On Interactable UnGrab** node.
+   <BR>Connect the input of the new **Set Simulate Physics** node to the output of the **On Interactable Ungrab** node.
 
 ![Set Simulate Physics screenshot](./img/object-tutorial/full-grab-events.png)
 
