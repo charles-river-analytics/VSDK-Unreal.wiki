@@ -1,6 +1,6 @@
 # Installation and Setup
 
-> <sub><sup>This is the wiki for VSDK Unreal. For VSDK Unity documentation, see the [VSDK Unity wiki](https://github.com/charles-river-analytics/VSDK-Unity/wiki).</sup></sub>
+> <sub><sup>These instructions are for VSDK Unreal. For VSDK Unity documentation, see the [VSDK Unity wiki](https://github.com/charles-river-analytics/VSDK-Unity/wiki).</sup></sub>
 
 VSDK Unreal is stored on GitHub as a complete project. It requires no outside dependencies; to install it, just clone or download the project to a convenient folder.
 
