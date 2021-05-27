@@ -1,4 +1,4 @@
-# Understanding Interactable Objects
+# Introduction to Interactable Objects
 
 In XR applications, users want to pick up and manipulate objects using controllers and/or hand tracking. Interactable Objects are a common design element across XR applications, and they are the core of VSDK's interaction system.
 
