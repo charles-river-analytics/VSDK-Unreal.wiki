@@ -14,6 +14,3 @@ How you set up your project depends on whether you are creating a new project or
 ### To migrate an existing project
 Add the VSDK components you need to your project using the Unreal Engine migration tool.
 
-## Coming Soon
-
-The resources available in a VSDK project will be described in several tutorials--coming soon!
